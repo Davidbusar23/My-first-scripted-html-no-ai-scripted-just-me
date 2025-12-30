@@ -1,0 +1,1 @@
+console.log("This is a fully scripted HTML page.");
